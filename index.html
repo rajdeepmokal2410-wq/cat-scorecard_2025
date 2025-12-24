@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAT 2024 – Scorecard Login</title>
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0a2a66, #0f4aa8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .login-box {
+      background: #ffffff;
+      width: 360px;
+      padding: 30px 28px;
+      border-radius: 10px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    }
+    .logo {
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      color: #0a2a66;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      text-align: center;
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 25px;
+    }
+    label {
+      font-size: 13px;
+      color: #333;
+      margin-bottom: 6px;
+      display: block;
+    }
+    input {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 16px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    input:focus {
+      outline: none;
+      border-color: #0f4aa8;
+    }
+    button {
+      width: 100%;
+      padding: 11px;
+      background: #0f4aa8;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0a2a66;
+    }
+    .links {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 12px;
+    }
+    .links a {
+      color: #0f4aa8;
+      text-decoration: none;
+    }
+    .footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 11px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <div class="logo">CAT 2025</div>
+    <div class="subtitle">Score Card Download Portal</div>
+
+    <form onsubmit="login(event)">
+      <label for="user">User ID / Registration No.</label>
+      <input id="user" type="text" placeholder="Enter User ID" required />
+
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Enter Password" required />
+
+      <button type="submit">Login</button>
+    </form>
+
+    <div class="links">
+      <a href="#">Forgot Password?</a>
+    </div>
+
+    <div class="footer">
+      © 2025 IIM CAT | 
+    </div>
+  </div>
+
+  <script>
+    function login(e) {
+      e.preventDefault();
+
+      const user = document.getElementById('user').value;
+      const pass = document.getElementById('password').value;
+
+      if (user === '252776' && pass === 'Prince@24') {
+        window.open('CAT_2025_252776.pdf', '_blank');
+      } else {
+        alert('Invalid User ID or Password');
+      }
+    }
+  </script>
+</body>
+</html>
